@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.deps/
+huawei-permissions-v2/
+huawei-permissions-v3/
+huawei-permissions-v4/
